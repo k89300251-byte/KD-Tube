@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>KD Tube Uploader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📤 KD Tube Video Uploader</h1>
+  </header>
+
+  <main>
+    <input type="file" id="videoInput" accept="video/mp4">
+    <input type="text" id="title" placeholder="Video title">
+    <input type="text" id="desc" placeholder="Video description">
+    <button onclick="generateJSON()">Generate JSON Entry</button>
+
+    <h2>JSON Entry</h2>
+    <textarea id="output" readonly></textarea>
+
+    <p>
+      👉 Copy this entry into your <code>videos.json</code> file inside your GitHub repo.<br>
+      Then upload your <code>.mp4</code> into the <code>/videos/</code> folder.
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
